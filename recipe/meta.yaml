@@ -1,11 +1,11 @@
 {% set name = "camelot-py" %}
-{% set version = "2.2.0" %}
+{% set version = "2.3.0" %}
 package:
   name: {{ name|lower }}
   version: {{ version }}
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/camelot_py-{{ version }}.tar.gz
-  sha256: 840cfe44ab2b5dc6b4360d28de55a2fbd6802ab18d12515cfbfc7596cf5547ff
+  sha256: 5377dc8d759f0e60a91b242aca74151c618e93e58ed688fe31c6fc9fa1ac4f46
 build:
   noarch: python
   entry_points:
